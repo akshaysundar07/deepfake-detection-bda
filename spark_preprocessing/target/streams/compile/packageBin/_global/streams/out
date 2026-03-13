@@ -1,0 +1,9 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /Users/akshaysundar/Documents/Semester_6/BDA/Project/spark_preprocessing/target/scala-2.12/spark-image-preprocessing_2.12-1.0.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	spark_preprocessing[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /Users/akshaysundar/Documents/Semester_6/BDA/Project/spark_preprocessing/target/scala-2.12/classes/spark_preprocessing[0m
+[0m[[0m[0mdebug[0m] [0m[0m	spark_preprocessing/SparkImageProcessor.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /Users/akshaysundar/Documents/Semester_6/BDA/Project/spark_preprocessing/target/scala-2.12/classes/spark_preprocessing/SparkImageProcessor.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	spark_preprocessing/SparkImageProcessor$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /Users/akshaysundar/Documents/Semester_6/BDA/Project/spark_preprocessing/target/scala-2.12/classes/spark_preprocessing/SparkImageProcessor$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
